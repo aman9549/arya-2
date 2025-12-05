@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    height: 100vh;
+    background: gray;
+    display: grid;
+    grid-template-columns: 200px 40px auto 150px;
+}
+
+.box{
+
+}
+
+.box:nth-child(1){
+    background: red;
+}
+.box:nth-child(2){
+    background: green;
+}
+.box:nth-child(3){
+    background:blue;
+}
+.box:nth-child(4){
+    background:yellow;
+}

@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* 
+
+Types of Positions
+
+1.) relative position ✅
+2.) absolute position ✅
+3.) stciky position
+4.) fixed position
+5.) static position
+
+*/
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 5px solid black; */
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+
+.container{
+    height: 700px;
+    width: 400px;
+    background: gray;
+    /* position: relative; */
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+}
+
+.box:nth-child(1){
+    background: red;
+    /* position: relative; */
+    left: 50px;
+    top: 100px;
+    /* z-index: 0; */
+}
+.box:nth-child(2){
+    background: green;
+    /* position: absolute; */
+    right: 0px;
+    top: 0;
+}
+.box:nth-child(3){
+    background: blue;
+    /* position: sticky; */
+    top: 100px;
+}
+.box:nth-child(4){
+    background: yellow;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}

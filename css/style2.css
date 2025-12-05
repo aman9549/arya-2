@@ -1,0 +1,18 @@
+.text{
+    color: rgba(0, 255, 234, 0.864);
+    font-size: 30px;
+    font-family:sans-serif;
+    font-style: italic;
+    text-align:start;
+    text-decoration: line-through;
+    text-transform: capitalize;
+    text-shadow: 2px 3px 10px black ;
+}
+
+
+body{
+    background-image: url(images/sports.jpg);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}

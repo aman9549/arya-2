@@ -1,0 +1,31 @@
+/* 
+
+Types of Selectors
+
+1.) Element Selector (tagname)
+2.) class Selector (.anyname)
+3.) id Selector (#anyname)
+4.) universal Selector (*)
+
+*/
+
+
+h1{
+    color: red;
+}
+
+.xyz{
+    color: green;
+}
+
+#abc{
+    color: magenta;
+    font-size: 10px;
+}
+
+*{
+    color: greenyellow;
+    font-size: 40px;
+}
+
+/* id > class > element > universal */

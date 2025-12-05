@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+:root {
+  --primary-color: #f7444e;
+  --secondry-color: #002c3e;
+  --dark-color: #0c0c0c;
+  --light-color: #ffffff;
+  --nav-color: #131313;
+  --brown-bg: #d4ced0;
+}
+
+:root {
+  --mont-font: "Montserrat", sans-serif;
+  --playfair-font: "Playfair Display", serif;
+}
+
+/* navbar starts */
+
+.navbar {
+  min-height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 150px;
+}
+
+.navbar .nav-logo img {
+  width: 250px;
+}
+
+.nav-links ul {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links ul li{
+  color: var(--nav-color);
+  font-family: var(--mont-font);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.nav-links ul a:nth-child(1) li{
+  color: var(--primary-color);
+}
+
+.nav-icons{
+  display: flex;
+  gap: 30px;
+}
+
+
+
+
+/* navbar ends */
+
+
+/* Hero section start */
+
+.hero-section{
+  min-height: 90vh;
+  background-image: url(assests/imgi_2_slider-bg.jpg);
+  background-position: center top ;
+  background-size: cover;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  
+}
+
+
+.hero-text{
+  width: 34%;
+  margin-left: 150px;
+  display: grid;
+  gap: 10px;
+}
+
+.hero-text h1{
+  color: var(--primary-color);
+  font-size: 72px;
+  font-family: var(--playfair-font);
+}
+
+.hero-text h1 span{
+  color: var(--secondry-color);
+}
+
+.hero-text p{
+  font-size: 16px;
+  font-family: var(--mont-font);
+  line-height: 22px;
+}
+
+.hero-btn{
+  height: 50px;
+  background: var(--primary-color);
+ width: 170px; 
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ color: var(--light-color);
+ font-family: var(--mont-font);
+ font-weight: 600;
+ text-transform: capitalize;
+}
+
+/* Hero section end */
+
+
+
